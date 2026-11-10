@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "eval": "node evals/run.mjs",
+    "eval:roles": "node evals/run.mjs --type validation"
   },
   "dependencies": {
     "dompurify": "^3.4.17",

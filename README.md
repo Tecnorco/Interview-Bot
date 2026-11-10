@@ -50,6 +50,22 @@ index.html
 src/
   main.js     UI: search, views, chat, key dialog
   roles.js    role definitions, aliases, validation
-  gemini.js   Gemini REST client (SSE streaming) + system prompt
+  gemini.js   Gemini REST client (SSE streaming)
+  prompt.js   system prompt (shared with the eval runner)
   style.css   styles and role theming
+evals/
+  golden.jsonl  100 golden eval cases
+  run.mjs       eval runner
+```
+
+## Evals
+
+`evals/golden.jsonl` holds 100 golden cases: 30 role-validation cases that run offline and 70 chat cases graded by an LLM judge. See [`evals/README.md`](evals/README.md).
+
+```bash
+npm run eval:roles
+```
+
+```bash
+GEMINI_API_KEY=... npm run eval
 ```
